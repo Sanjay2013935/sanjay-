@@ -1,0 +1,22 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+.myclass {
+  background-color: blue;
+}
+
+#myid {
+  background-color: cadetblue;
+}
+
+.sectiontag{
+display: flex;
+margin:20px;
+width: 50px;
+}
+
+.tabletag{
+margin:20px;
+}
